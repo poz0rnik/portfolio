@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Голов Степан — Архитектурное портфолио / Architecture Portfolio</title>
+  <meta name="description" content="Архитектурное портфолио Голова Степана. Избранные проекты 2023–2026: ревитализация наследия, общественные пространства, жилая архитектура и благоустройство. Саратов, СГТУ.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500&family=Manrope:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Fixed Monograph Running Header -->
+  <header class="folio-header" id="folioHeader">
+    <div class="folio-header__inner">
+      <a href="#cover" class="folio-brand" aria-label="Home">
+        <span class="folio-brand__label" data-i18n="header.portfolio">Портфолио</span>
+        <span class="folio-brand__sep">/</span>
+        <span class="folio-brand__author" data-i18n="header.author">Голов Степан</span>
+      </a>
+
+      <div class="folio-running" id="runningIndicator">
+        <span class="folio-running__pg" id="runningPg">PG. 01</span>
+        <span class="folio-running__dot"></span>
+        <span class="folio-running__title" id="runningTitle">Обложка</span>
+      </div>
+
+      <nav class="folio-nav" aria-label="Primary navigation">
+        <a href="#cv" class="folio-nav__link" data-i18n="nav.cv">CV</a>
+        <a href="#index" class="folio-nav__link" data-i18n="nav.index">Оглавление</a>
+        <a href="#projects" class="folio-nav__link" data-i18n="nav.works">Проекты</a>
+        <a href="#contact" class="folio-nav__link" data-i18n="nav.contact">Контакты</a>
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button type="button" class="lang-switch__btn is-active" data-lang="ru">RU</button>
+          <span class="lang-switch__slash">/</span>
+          <button type="button" class="lang-switch__btn" data-lang="en">EN</button>
+        </div>
+      </nav>
+
+      <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#cv" class="mobile-nav__link" data-i18n="nav.cv">CV</a>
+      <a href="#index" class="mobile-nav__link" data-i18n="nav.index">Оглавление</a>
+      <a href="#projects" class="mobile-nav__link" data-i18n="nav.works">Проекты</a>
+      <a href="#contact" class="mobile-nav__link" data-i18n="nav.contact">Контакты</a>
+      <div class="mobile-nav__lang">
+        <button type="button" class="lang-switch__btn is-active" data-lang="ru">RU</button>
+        <span>/</span>
+        <button type="button" class="lang-switch__btn" data-lang="en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Subtle Scroll Progress Hairline -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar" id="scrollProgress"></div>
+  </div>
+
+  <main id="mainContent">
+    <!-- ==================== SPREAD 01: COVER ==================== -->
+    <section class="spread spread--paper spread--cover" id="cover" data-pg="01" data-section-ru="Обложка" data-section-en="Cover">
+      <div class="drafting-grid" aria-hidden="true"></div>
+      <div class="spread__container cover-layout">
+        <div class="cover-top-meta">
+          <span class="mono-tag">A + U</span>
+          <span class="mono-tag" data-i18n="cover.coords">51°32'N 46°00'E · САРАТОВ</span>
+          <span class="mono-tag">2023 — 2026</span>
+        </div>
+
+        <div class="cover-center">
+          <div class="cover-title-block">
+            <p class="cover-eyebrow" data-i18n="cover.eyebrow">// Архитектурная монография //</p>
+            <h1 class="cover-title" data-i18n="cover.title">ПОРТФОЛИО</h1>
+            <div class="cover-subtitle-row">
+              <span class="cover-author" data-i18n="cover.author">ГОЛОВ СТЕПАН</span>
+              <span class="cover-rule" aria-hidden="true"></span>
+              <span class="cover-years" data-i18n="cover.selected">Избранные работы 2023—2026</span>
+            </div>
+            <p class="cover-lead" data-i18n="cover.lead">
+              Ревитализация объектов культурного наследия, жилая среда, общественные здания и ландшафтная архитектура. СГТУ им. Гагарина Ю.А.
+            </p>
+            <div class="cover-actions">
+              <a href="#index" class="btn-editorial btn-editorial--solid" data-i18n="cover.ctaIndex">К оглавлению (07)</a>
+              <a href="#cv" class="btn-editorial btn-editorial--ghost" data-i18n="cover.ctaCv">Обо мне и CV</a>
+            </div>
+          </div>
+
+          <div class="cover-visual-block">
+            <div class="cover-plate" id="coverPlate">
+              <div class="cover-plate__frame">
+                <img src="assets/01-mill/hero.jpg" alt="Мельница Т.Т. Червова" class="cover-plate__img is-active" data-cover-idx="0">
+                <img src="assets/02-svoboda/hero.jpg" alt="Досуговый центр Свобода" class="cover-plate__img" data-cover-idx="1">
+                <img src="assets/03-reconstruction/detail.jpg" alt="Жилой дом в условиях реконструкции" class="cover-plate__img" data-cover-idx="2">
+                <img src="assets/05-voskhozhdenie/hero.jpg" alt="Школа Восхождение" class="cover-plate__img" data-cover-idx="3">
+                <img src="assets/06-liniya-zhizni/hero.jpg" alt="Парк Линия жизни" class="cover-plate__img" data-cover-idx="4">
+              </div>
+              <div class="cover-plate__caption">
+                <span class="mono-tag" id="coverPlateNum">FIG. 01</span>
+                <span class="cover-plate__name" id="coverPlateName">Мельница Т.Т. Червова — Новоузенск</span>
+              </div>
+              <div class="cover-plate__dots" id="coverPlateDots" aria-label="Featured works preview"></div>
+            </div>
+
+            <figure class="cover-sketch">
+              <img src="assets/06-liniya-zhizni/sketch.jpg" alt="Авторский эскиз благоустройства" loading="eager">
+              <figcaption class="mono-tag" data-i18n="cover.sketchCaption">АВТОРСКИЙ ЭСКИЗ · «ЛИНИЯ ЖИЗНИ»</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="cover-footer">
+          <div class="scale-bar" aria-hidden="true">
+            <div class="scale-bar__ticks">
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <div class="scale-bar__labels">
+              <span>0</span><span>1</span><span>5</span><span>10m</span>
+            </div>
+          </div>
+          <a href="#cv" class="scroll-cue">
+            <span data-i18n="cover.scroll">// Листать монографию //</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M8 2.5V13.5M8 13.5L3.5 9M8 13.5L12.5 9" stroke="currentColor" stroke-width="1.2"/>
+            </svg>
+          </a>
+          <span class="page-folio">Pg. 01</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SPREAD 02: CV / ABOUT ==================== -->
+    <section class="spread spread--white spread--cv" id="cv" data-pg="02" data-section-ru="Обо мне / CV" data-section-en="About / CV">
+      <div class="spread__container">
+        <div class="spread-topbar">
+          <span class="mono-tag" data-i18n="cv.runningLeft">ПРОФИЛЬ / РЕЗЮМЕ</span>
+          <span class="mono-tag" data-i18n="cv.runningRight">00 — CURRICULUM VITAE</span>
+        </div>
+
+        <div class="cv-spread">
+          <!-- Asymmetric Left Page: Greeting + Portrait Slot + Bio -->
+          <div class="cv-left">
+            <div class="cv-hello-wrap">
+              <h2 class="cv-hello" data-i18n="cv.hello">Привет!</h2>
+              <p class="cv-tagline" data-i18n="cv.tagline">
+                Я <strong>Степан Голов</strong> — студент 5 курса направления «Архитектура» в СГТУ им. Гагарина Ю.А.
+              </p>
+              <p class="cv-bio" data-i18n="cv.bio">
+                Проектирую общественные пространства, жилую застройку в историческом контексте и концепции ревитализации памятников архитектуры. В работе ценю ясную конструктивную логику, тактичность к среде и выразительную графическую подачу — от первого угольного эскиза до детальных чертежей и визуализаций.
+              </p>
+            </div>
+
+            <!-- Dedicated Clean Portrait Frame (auto-loads assets/portrait.jpg when added) -->
+            <div class="portrait-card" id="portraitCard">
+              <div class="portrait-card__media">
+                <img src="assets/portrait.jpg" alt="Голов Степан" class="portrait-card__img" id="portraitImg">
+                <div class="portrait-card__placeholder" id="portraitPlaceholder">
+                  <div class="portrait-placeholder__grid" aria-hidden="true"></div>
+                  <span class="portrait-placeholder__monogram">ГС</span>
+                  <span class="portrait-placeholder__note mono-tag" data-i18n="cv.portraitNote">МЕСТО ДЛЯ ПОРТРЕТА · assets/portrait.jpg</span>
+                </div>
+              </div>
+              <div class="portrait-card__meta">
+                <div>
+                  <span class="mono-tag" data-i18n="cv.birthLabel">ДАТА РОЖДЕНИЯ</span>
+                  <span>21.05.2004</span>
+                </div>
+                <div>
+                  <span class="mono-tag" data-i18n="cv.cityLabel">ЛОКАЦИЯ</span>
+                  <span data-i18n="cv.cityVal">Саратов, Россия</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Asymmetric Right Page: Dense Swiss Editorial CV Grid -->
+          <div class="cv-right">
+            <div class="cv-display-head">
+              <span class="cv-big-label">CV</span>
+              <span class="cv-years-span mono-tag">2021 — 2026</span>
+            </div>
+
+            <div class="cv-grid">
+              <!-- Education -->
+              <div class="cv-block">
+                <h3 class="cv-block__title" data-i18n="cv.eduTitle">Образование</h3>
+                <div class="cv-entry">
+                  <span class="cv-entry__year mono-tag">2021 — 2026</span>
+                  <div class="cv-entry__body">
+                    <strong data-i18n="cv.eduUni">СГТУ имени Гагарина Ю.А.</strong>
+                    <p data-i18n="cv.eduDept">Институт Урбанистики, Архитектуры и Строительства, кафедра «Архитектура» · 5 курс</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Experience -->
+              <div class="cv-block">
+                <h3 class="cv-block__title" data-i18n="cv.expTitle">Опыт и практика</h3>
+                <div class="cv-entry">
+                  <span class="cv-entry__year mono-tag" data-i18n="cv.expRole1Date">2024 — 2026</span>
+                  <div class="cv-entry__body">
+                    <strong data-i18n="cv.expRole1">Капитан архитектурной лаборатории</strong>
+                    <p data-i18n="cv.expRole1Desc">Руководство проектной командой, распределение задач, сборка итоговых концепций и архитектурных подач.</p>
+                  </div>
+                </div>
+                <div class="cv-entry">
+                  <span class="cv-entry__year mono-tag">2023 — 2026</span>
+                  <div class="cv-entry__body">
+                    <strong data-i18n="cv.expRole2">Всероссийские архитектурные конкурсы</strong>
+                    <p data-i18n="cv.expRole2Desc">Участие в профильных конкурсах по благоустройству, жилой среде и сохранению объектов культурного наследия.</p>
+                  </div>
+                </div>
+                <div class="cv-entry">
+                  <span class="cv-entry__year mono-tag">2026</span>
+                  <div class="cv-entry__body">
+                    <strong data-i18n="cv.expRole3">Проект ревитализации ОКН «Мельница Т.Т. Червова»</strong>
+                    <p data-i18n="cv.expRole3Desc">Комплексное предпроектное исследование, лазерное сканирование, концепция приспособления под руководством ГАП ООО РСК «Наследие».</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Software / Tools -->
+              <div class="cv-block cv-block--full">
+                <h3 class="cv-block__title" data-i18n="cv.softTitle">Программное обеспечение</h3>
+                <div class="skills-columns">
+                  <div class="skills-group">
+                    <span class="skills-group__head mono-tag">BIM / CAD</span>
+                    <ul class="skills-list">
+                      <li>ArchiCAD</li>
+                      <li>AutoCAD</li>
+                      <li>SketchUp</li>
+                    </ul>
+                  </div>
+                  <div class="skills-group">
+                    <span class="skills-group__head mono-tag" data-i18n="cv.soft3d">3D и визуализация</span>
+                    <ul class="skills-list">
+                      <li>Blender</li>
+                      <li>D5 Render</li>
+                      <li>Twinmotion</li>
+                      <li>NanoBanana</li>
+                    </ul>
+                  </div>
+                  <div class="skills-group">
+                    <span class="skills-group__head mono-tag" data-i18n="cv.softGfx">Графика и подача</span>
+                    <ul class="skills-list">
+                      <li>Adobe Photoshop</li>
+                      <li>Adobe Illustrator</li>
+                      <li>Figma</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Contacts -->
+              <div class="cv-block cv-block--full cv-block--contacts">
+                <h3 class="cv-block__title" data-i18n="cv.contactTitle">Контакты</h3>
+                <div class="contact-strip">
+                  <button type="button" class="contact-chip" data-copy="craytnt@inbox.ru">
+                    <span class="mono-tag">EMAIL</span>
+                    <strong>craytnt@inbox.ru</strong>
+                  </button>
+                  <a href="tel:+79279118324" class="contact-chip" data-copy="+7 (927) 911-83-24">
+                    <span class="mono-tag" data-i18n="cv.phoneLabel">ТЕЛЕФОН</span>
+                    <strong>+7 (927) 911-83-24</strong>
+                  </a>
+                  <a href="https://t.me/poz0rnik" target="_blank" rel="noopener noreferrer" class="contact-chip">
+                    <span class="mono-tag">TELEGRAM</span>
+                    <strong>@poz0rnik</strong>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="spread-bottombar">
+          <span class="mono-tag" data-i18n="cv.footerNote">// Открыт к архитектурной практике и конкурсным коллаборациям //</span>
+          <span class="page-folio">Pg. 02</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SPREAD 03: CONTENTS / INDEX ==================== -->
+    <section class="spread spread--white spread--index" id="index" data-pg="03" data-section-ru="Оглавление" data-section-en="Contents">
+      <div class="spread__container">
+        <div class="spread-topbar">
+          <span class="mono-tag" data-i18n="index.runningLeft">ИЗБРАННЫЕ ПРОЕКТЫ 2023—2026</span>
+          <span class="mono-tag" data-i18n="index.runningRight">07 РАБОТ</span>
+        </div>
+
+        <div class="index-spread">
+          <!-- Left Half: Generous Editorial Whitespace + Hover Preview Stage -->
+          <div class="index-preview-stage">
+            <div class="index-preview-card" id="indexPreviewCard">
+              <div class="index-preview-card__img-wrap">
+                <img src="assets/01-mill/hero.jpg" alt="" id="indexPreviewImg">
+              </div>
+              <div class="index-preview-card__meta">
+                <div class="index-preview-card__top">
+                  <span class="mono-tag" id="indexPreviewCat">РЕВИТАЛИЗАЦИЯ ОКН</span>
+                  <span class="mono-tag" id="indexPreviewYear">2026</span>
+                </div>
+                <p class="index-preview-card__epigraph" id="indexPreviewEpigraph">// Мельничный городок — новый центр живой истории //</p>
+                <span class="mono-tag index-preview-card__loc" id="indexPreviewLoc">Новоузенск, Саратовская обл.</span>
+              </div>
+            </div>
+            <p class="index-hint mono-tag" data-i18n="index.hint">Наведите на проект для превью · Нажмите, чтобы перейти к развороту</p>
+          </div>
+
+          <!-- Right Half: Iconic Ultra-Thin Numbered Contents List (1. — 7.) -->
+          <div class="index-list-col">
+            <div class="index-header-row">
+              <h2 class="index-title" data-i18n="index.title">СОДЕРЖАНИЕ</h2>
+              <div class="filter-pills" id="filterPills" role="tablist" aria-label="Filter projects">
+                <button type="button" class="filter-pill is-active" data-filter="all" data-i18n="filter.all">Все (7)</button>
+                <button type="button" class="filter-pill" data-filter="heritage" data-i18n="filter.heritage">Наследие и среда</button>
+                <button type="button" class="filter-pill" data-filter="public" data-i18n="filter.public">Общественные</button>
+                <button type="button" class="filter-pill" data-filter="residential" data-i18n="filter.residential">Жильё</button>
+              </div>
+            </div>
+
+            <ol class="contents-list" id="contentsList">
+              <!-- Populated dynamically from js/data.js -->
+            </ol>
+          </div>
+        </div>
+
+        <div class="spread-bottombar">
+          <span class="mono-tag" data-i18n="index.footerNote">// Каждая работа доступна с нарезкой чертежей и зумом планшетов //</span>
+          <span class="page-folio">Pg. 03</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SPREADS 04–10: PROJECT MONOGRAPH SPREADS ==================== -->
+    <div id="projects" class="projects-monograph">
+      <!-- Populated dynamically from js/data.js -->
+    </div>
+
+    <!-- ==================== SPREAD 11: BACK COVER / CONTACT ==================== -->
+    <section class="spread spread--paper spread--backcover" id="contact" data-pg="11" data-section-ru="Контакты" data-section-en="Contact">
+      <div class="drafting-grid" aria-hidden="true"></div>
+      <div class="spread__container backcover-layout">
+        <div class="spread-topbar">
+          <span class="mono-tag" data-i18n="back.runningLeft">ЗАКЛЮЧЕНИЕ / КОНТАКТЫ</span>
+          <span class="mono-tag">2026</span>
+        </div>
+
+        <div class="backcover-center">
+          <p class="backcover-epigraph" data-i18n="back.epigraph">// Спасибо за внимание к монографии //</p>
+          <h2 class="backcover-title" data-i18n="back.title">Давайте создадим<br>проект вместе</h2>
+          <p class="backcover-sub" data-i18n="back.sub">
+            Открыт к предложениям о работе, стажировках в архитектурных бюро, участию в конкурсах и совместных проектах.
+          </p>
+
+          <div class="backcover-contacts">
+            <a href="https://t.me/poz0rnik" target="_blank" rel="noopener noreferrer" class="back-contact-item">
+              <span class="mono-tag">TELEGRAM</span>
+              <span class="back-contact-item__val">@poz0rnik ↗</span>
+            </a>
+            <button type="button" class="back-contact-item" data-copy="craytnt@inbox.ru">
+              <span class="mono-tag">EMAIL</span>
+              <span class="back-contact-item__val">craytnt@inbox.ru</span>
+            </button>
+            <a href="tel:+79279118324" class="back-contact-item" data-copy="+7 (927) 911-83-24">
+              <span class="mono-tag" data-i18n="cv.phoneLabel">ТЕЛЕФОН</span>
+              <span class="back-contact-item__val">+7 (927) 911-83-24</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="spread-bottombar">
+          <span class="mono-tag" data-i18n="back.colophon">ГОЛОВ СТЕПАН · АРХИТЕКТУРНОЕ ПОРТФОЛИО · САРАТОВ, 2026</span>
+          <a href="#cover" class="mono-tag back-top-link" data-i18n="back.top">↑ На обложку</a>
+          <span class="page-folio">Pg. 11</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FULL PROJECT CASE STUDY DRAWER ==================== -->
+  <div class="case-modal" id="caseModal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="case-modal__backdrop" data-close-case></div>
+    <div class="case-modal__sheet" id="caseModalSheet">
+      <div class="case-modal__bar">
+        <div class="case-modal__crumb">
+          <span class="mono-tag" id="caseModalNum">01</span>
+          <span class="case-modal__sep">/</span>
+          <span class="case-modal__name" id="caseModalTitle"></span>
+        </div>
+        <div class="case-modal__controls">
+          <button type="button" class="case-nav-btn" id="casePrevBtn" aria-label="Previous project">←</button>
+          <button type="button" class="case-nav-btn" id="caseNextBtn" aria-label="Next project">→</button>
+          <button type="button" class="case-close-btn" data-close-case aria-label="Close">
+            <span data-i18n="modal.close">Закрыть</span>
+            <span>✕</span>
+          </button>
+        </div>
+      </div>
+      <div class="case-modal__body" id="caseModalBody">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== PAN & ZOOM ARCHITECTURAL LIGHTBOX ==================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="lightbox__topbar">
+      <div class="lightbox__info">
+        <span class="mono-tag" id="lightboxCounter">01 / 08</span>
+        <span class="lightbox__caption" id="lightboxCaption"></span>
+      </div>
+      <div class="lightbox__tools">
+        <button type="button" class="lb-btn" id="lbZoomOut" aria-label="Zoom out">−</button>
+        <span class="mono-tag lb-zoom-val" id="lbZoomVal">100%</span>
+        <button type="button" class="lb-btn" id="lbZoomIn" aria-label="Zoom in">+</button>
+        <button type="button" class="lb-btn" id="lbZoomReset" aria-label="Reset zoom">1:1</button>
+        <button type="button" class="lb-btn lb-btn--close" id="lbClose" aria-label="Close lightbox">✕</button>
+      </div>
+    </div>
+    <div class="lightbox__stage" id="lightboxStage">
+      <button type="button" class="lightbox__arrow lightbox__arrow--prev" id="lbPrev" aria-label="Previous image">‹</button>
+      <div class="lightbox__canvas" id="lightboxCanvas">
+        <img src="" alt="" id="lightboxImg" draggable="false">
+      </div>
+      <button type="button" class="lightbox__arrow lightbox__arrow--next" id="lbNext" aria-label="Next image">›</button>
+    </div>
+    <div class="lightbox__hint mono-tag" data-i18n="lightbox.hint">Колёсико мыши или +/- для зума · Перетаскивайте планшет при увеличении · Esc для выхода</div>
+  </div>
+
+  <!-- Copy Toast -->
+  <div class="toast" id="copyToast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
